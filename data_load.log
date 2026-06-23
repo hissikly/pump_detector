@@ -1,0 +1,78 @@
+== Модуль tradestats (23 дней) ==
+  tradestats 2024-10-08: +789
+  tradestats 2024-10-04: +784
+  tradestats 2024-10-07: +766
+  tradestats 2024-10-01: +879
+  tradestats 2024-10-03: +838
+  tradestats 2024-10-02: +837
+  tradestats 2024-10-14: +794
+  tradestats 2024-10-15: +871
+  tradestats 2024-10-10: +792
+  tradestats 2024-10-16: +859
+  tradestats 2024-10-11: +834
+  tradestats 2024-10-09: +818
+  tradestats 2024-10-18: +830
+  tradestats 2024-10-17: +801
+  tradestats 2024-10-21: +777
+  tradestats 2024-10-22: +808
+  tradestats 2024-10-23: +765
+  tradestats 2024-10-24: +774
+  tradestats 2024-10-25: +881
+  tradestats 2024-10-29: +853
+  tradestats 2024-10-30: +858
+  tradestats 2024-10-28: +929
+  tradestats 2024-10-31: +827
+  -> сохранено 18964 строк в /Users/hissikly/Documents/moex_pump_detector/data/tradestats.parquet
+
+== Модуль hi2 (23 дней) ==
+  hi2 2024-10-03: +33
+  hi2 2024-10-01: +33
+  hi2 2024-10-08: +33
+  hi2 2024-10-04: +33
+  hi2 2024-10-02: +33
+  hi2 2024-10-07: +33
+  hi2 2024-10-10: +33
+  hi2 2024-10-11: +33
+  hi2 2024-10-14: +33
+  hi2 2024-10-15: +33
+  hi2 2024-10-09: +33
+  hi2 2024-10-16: +33
+  hi2 2024-10-17: +33
+  hi2 2024-10-21: +33
+  hi2 2024-10-22: +33
+  hi2 2024-10-23: +33
+  hi2 2024-10-24: +33
+  hi2 2024-10-18: +33
+  hi2 2024-10-25: +33
+  hi2 2024-10-30: +33
+  hi2 2024-10-28: +33
+  hi2 2024-10-29: +33
+  hi2 2024-10-31: +33
+  -> сохранено 759 строк в /Users/hissikly/Documents/moex_pump_detector/data/hi2.parquet
+
+== Модуль alerts (23 дней) ==
+  alerts 2024-10-07: +28
+  alerts 2024-10-02: +44
+  alerts 2024-10-01: +35
+  alerts 2024-10-04: +14
+  alerts 2024-10-03: +16
+  alerts 2024-10-08: +22
+  alerts 2024-10-09: +101
+  alerts 2024-10-14: +17
+  alerts 2024-10-11: +5
+  alerts 2024-10-15: +22
+  alerts 2024-10-10: +0
+  alerts 2024-10-16: +31
+  alerts 2024-10-17: +10
+  alerts 2024-10-18: +15
+  alerts 2024-10-22: +0
+  alerts 2024-10-23: +8
+  alerts 2024-10-21: +11
+  alerts 2024-10-24: +1
+  alerts 2024-10-25: +23
+  alerts 2024-10-29: +12
+  alerts 2024-10-30: +3
+  alerts 2024-10-31: +28
+  alerts 2024-10-28: +57
+  -> сохранено 503 строк в /Users/hissikly/Documents/moex_pump_detector/data/alerts.parquet
+
